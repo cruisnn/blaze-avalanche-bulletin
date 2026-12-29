@@ -1,8 +1,272 @@
 {
-  "generated_at_jst": "2026-12-29T19:02:21+09:00",
-  "generated_at_utc": "2026-12-29T10:02:21+00:00",
-  "build_marker": "20261229-190221J",
+  "generated_at_jst": "2026-12-30T07:40:37+09:00",
+  "generated_at_utc": "2026-12-29T22:40:37+00:00",
+  "build_marker": "20261230-074037J",
   "days": [
+    {
+      "date": "2026-12-30",
+      "jan": {
+        "published_jst": "2026-12-30T05:00:00+09:00",
+        "elevations": {
+          "ALP": {
+            "confidence": "Fair",
+            "note": "We continue to seek further information from the alpine.",
+            "rating": "Considerable",
+            "rating_source": "archive",
+            "level": 3
+          },
+          "TL": {
+            "confidence": "Fair",
+            "note": "",
+            "rating": "Moderate",
+            "rating_source": "archive",
+            "level": 2
+          },
+          "BTL": {
+            "confidence": "Fair",
+            "note": "",
+            "rating": "Low",
+            "rating_source": "archive",
+            "level": 1
+          }
+        },
+        "advice": "Strong north westerly winds in the alpine may limit our ability to push to higher elevations today. Pockets of wind slab will be forming at higher elevations alongside fresh cornice formations. At lower elevations conditions will be good with plenty of fresh snow over the previous week that appears to be settling. Continue to manage steep terrain where the latest new snow may overload the previous snow surface.",
+        "problems": [
+          {
+            "name": "Wind slab",
+            "rose": {
+              "ALP": {
+                "NE": "a",
+                "E": "a",
+                "SE": "a",
+                "S": "a",
+                "SW": "a"
+              },
+              "TL": {
+                "NE": "b",
+                "E": "b",
+                "SE": "b",
+                "S": "b",
+                "SW": "b"
+              },
+              "BTL": {}
+            },
+            "likelihood": [
+              "Likely"
+            ],
+            "sizes": [
+              2.0,
+              1.5,
+              1.0
+            ],
+            "description": "Strong north west winds will be transporting fresh wind load onto lee slopes at upper elevations. Expect wind slabs to be forming near the ridgeline."
+          },
+          {
+            "name": "Storm slab",
+            "rose": {
+              "ALP": {},
+              "TL": {
+                "N": "a",
+                "NE": "a",
+                "E": "a",
+                "SE": "a",
+                "S": "a",
+                "SW": "a",
+                "W": "a",
+                "NW": "a"
+              },
+              "BTL": {
+                "N": "b",
+                "NE": "b",
+                "E": "b",
+                "SE": "b",
+                "S": "b",
+                "SW": "b",
+                "W": "b",
+                "NW": "b"
+              }
+            },
+            "likelihood": [
+              "Possible"
+            ],
+            "sizes": [
+              1.5,
+              1.0
+            ],
+            "description": "Storm slab may be found at lower elevations and possibly be reactive in steep terrain."
+          }
+        ],
+        "summary": {
+          "Avalanche": "We have received no new reports of avalanche activity across the region.",
+          "Snowpack": "We have received a further 20cm of new snow in the last 24 hours in the north of the  region. This latest storm snow overlies a crust on steep solar aspects below 800m in the upper pack. On northerly aspects the mid pack contains a density change. The previously reported December 18th layer of concern is now buried and is producing non propagating results in testing.",
+          "Weather": "North west winds are expected to be gusting to strong in the alpine as a low pressure system to our east is squeezed by an approaching high. Light snow flurries are expected during the day which will taper by the afternoon. Temperatures will remain cold."
+        },
+        "source_url": "https://data.nadare.jp/avalanche_informations/11828?locale=en"
+      },
+      "niseko": {
+        "title": "ニセコ雪崩情報第19号 Niseko Avalanche Info No.19",
+        "bulletin_number": 19,
+        "source_url": "https://niseko.nadare.info/2026/12/30/%e3%83%8b%e3%82%bb%e3%82%b3%e9%9b%aa%e5%b4%a9%e6%83%85%e5%a0%b1%e7%ac%ac19%e5%8f%b7-niseko-avalanche-info-no-19/",
+        "published_jst": "2026-12-30T07:39:41+09:00",
+        "jma_map_url": "https://niseko.nadare.info/wp-content/uploads/2026/12/20261229201100_0_Z__C_010000_20261229180000_MET_CHT_JCIspas_JCP600x581_JRjmahp_image.png",
+        "masthead": "",
+        "footer": "出典 Source：気象庁 JMA website (www.jma.go.jp/bosai/weather_map/)",
+        "japanese_verbatim": "山麓-10度風やや強く降雪20cm　モイワ800m-14度北西13.5m降雪30cm風雪断続ふきだまり発達100cm　ヒラフ花園-15.7度南南西4.9m突風25m/sふきだまり発達　日本海弁慶岬北14m　神威岬北13m気圧1014hPa波高3m、\n\n冬型の気圧配置が続き標高800m以上西側はやや強い風雪でふきだまりが発達、西尾根標高1000m鉱山の沢南斜面の雪崩リスクは高い。吹雪には息があり、それが発達する風成雪スラブの内部構造を不安定にしている。風が10m以下に落ちれば圧密して弱線が消えて安定する。今日はふきだまりの堆積域にはいってはならない。各データから標高800m以上のノールや風下側で破断面厚100cmの面発生表層雪崩が起こる危険がある。\n\nリフト運行とパトロール判断によるがモイワ6番ゲートは午前10時から午後1時まで開けられる予定。生存救出を可能にするため今日はビーコンの装着を義務づける。スマホやレッコはビーコンの代わりにはならない。生半可な知識でパトロールを言いくるめ、ゲートを通ろうとしてはならない。またロープをくぐってはならない。森の中はリセットされて素晴らしく良い。沢は埋まっていない。転落立ち木衝突に注意。滑走は一人ずつ。凍傷に注意。良い一日を。",
+        "english_verbatim": "Moiwa base -10℃, moderate wind, 20cm snowfall. Moiwa 800m: -14℃, NW13.5m/s, 30cm snowfall, intermittent snow&wind generating 100cm snowdrift. Hirafu Hanazono: -15.7℃, SSW4.9m/s with 25m/s gusts, snowdrifts developments. Coastal data: Benkei cape N14m/s, Kamui cape N13m/s, 1014hPa, 3m waves.\n\nA winter atmospheric pressure distribution continues and the wind is blowing strong in the western side above 800m elevation, making big snowdrift  developments. The avalanche risk in 1000m West Ridge and the south aspect of Kozan no Sawa (Back Bowl) is high. The wind during snow storms come in surges, making the internal structure of developing wind slabs unstable. Once the wind drops below 10 m/s, the snow starts to consolidates, internal weak lines fade, and conditions stabilize. Do not enter zones with heavy snowdrift deposit today. Observations and weather data indicates a considerable risk of surface slab avalanches with a 100cm fracture depth on knolls and leeward slopes above 800m.\n\nDepending on lift operations and patrol judgment, Moiwa Gate 6 is scheduled to open from 10AM to 1PM, however wearing an avalanche beacon will be mandatory today in order to make live rescue possible. Smartphones and RECCO reflectors are no substitute for a beacon. Do not try to talk your way past the ski patrol through the gates with half-baked knowledge. Do not duck ropes. The treeruns are reset and in fantastic shape. Creeks are not filled in. Watch out for falls and tree collisions. Ride one at a time. Beware of frostbite. Have a good day.",
+        "observations": {
+          "base_temp": "-10℃",
+          "base_snow": "20cm",
+          "moiwa_temp": "-14℃",
+          "moiwa_wind": "NW13.5m/s",
+          "hirafu_temp": "-15.7℃",
+          "hirafu_wind": "SSW4.9m/s",
+          "hirafu_snow": null,
+          "hirafu_elevation": null,
+          "pressure": "1014hPa",
+          "coastal_wind": "Coastal data: Benkei cape N14m/s, Kamui cape N13m/s"
+        },
+        "gates": [
+          {
+            "number": 6,
+            "quote": "Depending on lift operations and patrol judgment, Moiwa Gate 6 is scheduled to open from 10AM to 1PM, however wearing an avalanche beacon will be mandatory today in order to make live rescue possible."
+          }
+        ],
+        "risks": [
+          "The avalanche risk in 1000m West Ridge and the south aspect of Kozan no Sawa (Back Bowl) is high.",
+          "Depending on lift operations and patrol judgment, Moiwa Gate 6 is scheduled to open from 10AM to 1PM, however wearing an avalanche beacon will be mandatory today in order to make live rescue possible."
+        ],
+        "hazards": [
+          "Depending on lift operations and patrol judgment, Moiwa Gate 6 is scheduled to open from 10AM to 1PM, however wearing an avalanche beacon will be mandatory today in order to make live rescue possible.",
+          "Do not try to talk your way past the ski patrol through the gates with half-baked knowledge.",
+          "Creeks are not filled in.",
+          "Watch out for falls and tree collisions."
+        ],
+        "translation_flags": [],
+        "map_file": "data/81240e96e32f49d6bcc3.png"
+      },
+      "cross_check": {
+        "scope": "JAN covers SW Hokkaido. Niseko describes local conditions. Its narrative has no direct conversion to JAN’s elevation ratings.",
+        "problems": [
+          "Wind slab",
+          "Storm slab"
+        ],
+        "notes": [
+          "Terms appearing in both reports: Wind slab.",
+          "Shared English terms in the reports: wind.",
+          "JAN separates three elevation bands. Niseko’s quoted wording applies only in its stated context.",
+          "Numbered gate notices appear in the local report."
+        ],
+        "trend": [
+          {
+            "date": "2026-12-28",
+            "levels": [
+              3,
+              3,
+              2
+            ],
+            "confidence": [
+              "Low",
+              "Fair",
+              "Fair"
+            ],
+            "pressure": "1013hPa",
+            "base_snow": "降雪30cm",
+            "moiwa_wind": "light wind"
+          },
+          {
+            "date": "2026-12-29",
+            "levels": [
+              3,
+              2,
+              2
+            ],
+            "confidence": [
+              "Low",
+              "Low",
+              "Fair"
+            ],
+            "pressure": "1010hPa",
+            "base_snow": "8cm",
+            "moiwa_wind": "WNW5m/s"
+          },
+          {
+            "date": "2026-12-30",
+            "levels": [
+              3,
+              2,
+              1
+            ],
+            "confidence": [
+              "Fair",
+              "Fair",
+              "Fair"
+            ],
+            "pressure": "1014hPa",
+            "base_snow": "20cm",
+            "moiwa_wind": "NW13.5m/s"
+          }
+        ],
+        "delta": {
+          "levels": [
+            0,
+            -1,
+            -1
+          ],
+          "confidence": [
+            [
+              "Low",
+              "Fair"
+            ],
+            [
+              "Fair",
+              "Fair"
+            ],
+            [
+              "Fair",
+              "Fair"
+            ]
+          ],
+          "pressure": 1.0,
+          "base_snow": -10.0,
+          "moiwa_wind": null
+        },
+        "regional": {
+          "ALP": {
+            "rating": "Considerable",
+            "confidence": "Fair"
+          },
+          "TL": {
+            "rating": "Moderate",
+            "confidence": "Fair"
+          },
+          "BTL": {
+            "rating": "Low",
+            "confidence": "Fair"
+          }
+        },
+        "local_risk": [
+          "The avalanche risk in 1000m West Ridge and the south aspect of Kozan no Sawa (Back Bowl) is high.",
+          "Depending on lift operations and patrol judgment, Moiwa Gate 6 is scheduled to open from 10AM to 1PM, however wearing an avalanche beacon will be mandatory today in order to make live rescue possible."
+        ],
+        "local_hazards": [
+          "Depending on lift operations and patrol judgment, Moiwa Gate 6 is scheduled to open from 10AM to 1PM, however wearing an avalanche beacon will be mandatory today in order to make live rescue possible.",
+          "Do not try to talk your way past the ski patrol through the gates with half-baked knowledge.",
+          "Creeks are not filled in.",
+          "Watch out for falls and tree collisions."
+        ],
+        "translation_flags": [],
+        "glossary": {
+          "ふきだまり": "wind drift / wind-deposited snow",
+          "雪庇": "cornice",
+          "弱層": "weak layer",
+          "沢": "gully / creek",
+          "見込み": "expected / anticipated",
+          "森林限界": "treeline",
+          "森林帯": "forested zone",
+          "山麓": "mountain base (often rendered as Moiwa base)"
+        }
+      }
+    },
     {
       "date": "2026-12-29",
       "jan": {
@@ -1389,18 +1653,18 @@
           {
             "date": "2026-12-23",
             "levels": [
-              2,
-              2,
-              1
+              null,
+              null,
+              null
             ],
             "confidence": [
-              "Fair",
-              "Fair",
-              "Fair"
+              null,
+              null,
+              null
             ],
-            "pressure": "1028hPa",
-            "base_snow": "no snowfall",
-            "moiwa_wind": "WNW1.1m/s"
+            "pressure": null,
+            "base_snow": null,
+            "moiwa_wind": null
           },
           {
             "date": "2026-12-24",
@@ -1437,27 +1701,27 @@
         ],
         "delta": {
           "levels": [
-            0,
-            0,
-            0
+            null,
+            null,
+            null
           ],
           "confidence": [
             [
-              "Fair",
+              null,
               "Fair"
             ],
             [
-              "Fair",
+              null,
               "Fair"
             ],
             [
-              "Fair",
+              null,
               "Fair"
             ]
           ],
-          "pressure": -8.0,
+          "pressure": null,
           "base_snow": null,
-          "moiwa_wind": 1.4
+          "moiwa_wind": null
         },
         "regional": {
           "ALP": {
@@ -1686,18 +1950,18 @@
           {
             "date": "2026-12-23",
             "levels": [
-              2,
-              2,
-              1
+              null,
+              null,
+              null
             ],
             "confidence": [
-              "Fair",
-              "Fair",
-              "Fair"
+              null,
+              null,
+              null
             ],
-            "pressure": "1028hPa",
-            "base_snow": "no snowfall",
-            "moiwa_wind": "WNW1.1m/s"
+            "pressure": null,
+            "base_snow": null,
+            "moiwa_wind": null
           },
           {
             "date": "2026-12-24",
@@ -1760,263 +2024,6 @@
         "local_hazards": [
           "Moiwa 800m: -3.6℃, NW3.1m/s, 10cm new snow, snowdrift slowly developing, poor visibility.",
           "Since the bamboo grass and bushes are not buried, off-piste skiing is unsuitable and rescue operations would be difficult; therefore, off-piste skiing from the ski resort is not yet allowed."
-        ],
-        "translation_flags": [],
-        "glossary": {
-          "ふきだまり": "wind drift / wind-deposited snow",
-          "雪庇": "cornice",
-          "弱層": "weak layer",
-          "沢": "gully / creek",
-          "見込み": "expected / anticipated",
-          "森林限界": "treeline",
-          "森林帯": "forested zone",
-          "山麓": "mountain base (often rendered as Moiwa base)"
-        }
-      }
-    },
-    {
-      "date": "2026-12-23",
-      "jan": {
-        "published_jst": "2026-12-23T07:00:00+09:00",
-        "elevations": {
-          "ALP": {
-            "confidence": "Fair",
-            "note": "Uncertainty due to notable weak layers in the snowpack",
-            "rating": "Moderate",
-            "rating_source": "archive",
-            "level": 2
-          },
-          "TL": {
-            "confidence": "Fair",
-            "note": "Uncertainty due to notable weak layers in the snowpack",
-            "rating": "Moderate",
-            "rating_source": "archive",
-            "level": 2
-          },
-          "BTL": {
-            "confidence": "Fair",
-            "note": "Uncertainty due to notable weak layers in the snowpack",
-            "rating": "Low",
-            "rating_source": "archive",
-            "level": 1
-          }
-        },
-        "advice": "Despite more settled weather, wind and storm slab avalanches are still possible today. Be aware that there is a lot of uncertainty in the snowpack at the moment with recent skier-triggered avalanches and propagating snowpack test results occurring on two layers of concern. Any slabs that have formed could fail on these weak layers producing avalanches large enough to cause serious harm and/or bury someone. Take a conservative approach to decision making and choose mellow slopes until the snowpack heals.",
-        "problems": [
-          {
-            "name": "Wind slab",
-            "rose": {
-              "ALP": {
-                "N": "a",
-                "NE": "a",
-                "E": "a",
-                "SE": "a",
-                "S": "a",
-                "NW": "a"
-              },
-              "TL": {
-                "N": "a",
-                "NE": "a",
-                "E": "a",
-                "SE": "a",
-                "S": "a",
-                "NW": "a"
-              },
-              "BTL": {}
-            },
-            "likelihood": [
-              "Possible"
-            ],
-            "sizes": [
-              2.0,
-              1.5,
-              1.0
-            ],
-            "description": "Moderate NW through SW winds over the past 48 hours have created wind slabs on lee features in the alpine and at treeline. Moderate winds will continue today but winds will shift direction to SE in Niseko zone and S/SW in the northern part of the region meaning fresh wind slab could develop on new lee aspects. Avoid ridgetop entries, convex rolls and cross-loaded features if you find more cohesive, wind-driven snow."
-          },
-          {
-            "name": "Storm slab",
-            "rose": {
-              "ALP": {},
-              "TL": {
-                "N": "a",
-                "NE": "a",
-                "E": "a",
-                "SE": "a",
-                "S": "a",
-                "SW": "a",
-                "W": "a",
-                "NW": "a"
-              },
-              "BTL": {
-                "N": "b",
-                "NE": "b",
-                "E": "b",
-                "SE": "b",
-                "S": "b",
-                "SW": "b",
-                "W": "b",
-                "NW": "b"
-              }
-            },
-            "likelihood": [
-              "Possible"
-            ],
-            "sizes": [
-              2.0,
-              1.5,
-              1.0
-            ],
-            "description": "Density inversions (dense snow on top of less dense snow) have been observed within the recent storm snow. Ensure you evaluate the upper snowpack before committing to a slope - if you notice a density inversion, particularly if it lies above a firm sliding layer, choose lower angle slopes with good runouts."
-          }
-        ],
-        "summary": {
-          "Avalanche": "Numerous size 1 dry loose avalanches were ski cut yesterday in steep terrain on Shiribetsu on north and east aspects at treeline. \n\nOn Dec 20, a size 2.5 skier-triggered Wind Slab avalanche occurred in the Moiwa backcountry on a SE aspect at 900m - two skiers were caught in the avalanche and sustained moderate injuries and were subsequently airlifted for further medical treatment.\n\nAlso on Dec 20, two size 1.5 skier-triggered Storm Slab avalanches were reported at Shiribetsu on a S/SE aspect at 850m. Snowpack tests from a similar location showed reactive results with failure on a facet/crust combo around 40-50cm down.",
-          "Snowpack": "Yesterday saw recent storm snow rapidly settle due to warmer temps and solar radiation. A thin sun crust has now formed on the surface on solar slopes below 800m. Within the upper snowpack, density inversions have been noted, some of which sit above a firm melt-freeze crust which formed on Dec 18. Facets (weak sugary crystals) have been observed above this crust in some zones. The Dec 18 melt-freeze crust is our primary layer of concern at the moment and is found 30-50cm deep in many zones in the Niseko region (Moiwa, Yotei, Shiribetsu) with recent avalanches and propagating results seen in snowpack tests. Our secondary layer of concern is a large melt form complex that is around 60-100cm deep. The Dec 20 avalanche incident in the Moiwa backcountry was thought to have initially run on the Dec 18 melt-freeze crust but then stepped down to this deeper layer. We are currently monitoring these two layers of concern across the region.",
-          "Weather": "Mainly fine this morning with cloud increasing throughout the day with up to 5cm snow forecast late afternoon and evening. Light-moderate southeast winds are expected in the Niseko zone with moderate south/southwest winds in the northern part of the region. High -2C at 800m."
-        },
-        "source_url": "https://data.nadare.jp/avalanche_informations/11596?locale=en"
-      },
-      "niseko": {
-        "title": "ニセコ雪崩情報第12号 Niseko Avalanche Info No.12",
-        "bulletin_number": 12,
-        "source_url": "https://niseko.nadare.info/2026/12/23/%e3%83%8b%e3%82%bb%e3%82%b3%e9%9b%aa%e5%b4%a9%e6%83%85%e5%a0%b1%e7%ac%ac12%e5%8f%b7-niseko-avalanche-info-no-12-2/",
-        "published_jst": "2026-12-23T07:42:41+09:00",
-        "jma_map_url": "https://niseko.nadare.info/wp-content/uploads/2026/12/20261222201400_0_Z__C_010000_20261222180000_MET_CHT_JCIspas_JCP600x581_JRjmahp_image.png",
-        "masthead": "",
-        "footer": "出典 Source：気象庁 JMA website (www.jma.go.jp/bosai/weather_map/)",
-        "japanese_verbatim": "山麓-5度降雪なく路面凍結　モイワ800m -4.7度 西北西1.1m 視界良　ヒラフ花園-5.5度北東6.1m　見返り800m 温度不明 東2m 降雪なく視界良　日本海弁慶岬西南西3m　神威岬南南西6m気圧1028hPa、\n\n24時間の降雪わずか。現在の積雪表面に12月23日層が作られる見込み。全体の雪崩リスクは低い。鉱山の沢側壁の滑走はこの時期避けるべき。今後の降雪下でスラブが発達すれば滑走刺激で大規模な表層雪崩が起こる危険が高まる。ピットチェックを過信すべきではない。安易すぎる。弱層が確認できなくとも強い風雪下では弱線破断が起こり雪崩れることがある。シューティングクラック、ストームスラブなどの言葉を知っていても、何故そうなるかの理解がなければ事故防止には役立たない。ゲレンデの圧雪は素晴らしく良い。天候急変に注意。ロープをくぐることはここでは強く禁じられている。良い1日を。",
-        "english_verbatim": "Moiwa base -5℃, no snowfall, icy roads. Moiwa 800m: -4.7℃, WNW1.1m/s, good visibility. Hirafu Hanazono: -5.5℃, NE6.1m/s. Mikaeri 800m: temp. n/a, E2m/s, no snowfall and good visibility. Coastal data: Benkei cape WSW3m/s, Kamui cape SSW6m/s, 1028hPa.\n\nVery light snowfall in 24h. The current snow surface will form a 12/23 layer in the future snowpack. The overall avalanche hazard level is low today. It is highly recommended to avoid riding the Kozan no Sawa sidewalls around this time of the season. Large scale surface slab avalanches will be highly likely to occur as the slabs develop in the next storm cycle. Don’t over-rely on pit-checks. That’s too naive. Even if no weak layer shows up, fracture propagation can still occur under heavy wind and snow, triggering an avalanche. Knowing terms like “shooting cracks” or “storm slabs” is useless for accident prevention unless you understand why they happen. Groomed runs are in fantastic shape. Watch out for sudden weather changes. Ducking ropes is strictly prohibited here. Have a nice day.",
-        "observations": {
-          "base_temp": "-5℃",
-          "base_snow": "no snowfall",
-          "moiwa_temp": "-4.7℃",
-          "moiwa_wind": "WNW1.1m/s",
-          "hirafu_temp": "-5.5℃",
-          "hirafu_wind": "NE6.1m/s",
-          "hirafu_snow": null,
-          "hirafu_elevation": null,
-          "pressure": "1028hPa",
-          "coastal_wind": "Coastal data: Benkei cape WSW3m/s, Kamui cape SSW6m/s"
-        },
-        "gates": [],
-        "risks": [
-          "The overall avalanche hazard level is low today.",
-          "Large scale surface slab avalanches will be highly likely to occur as the slabs develop in the next storm cycle."
-        ],
-        "hazards": [
-          "Moiwa 800m: -4.7℃, WNW1.1m/s, good visibility.",
-          "n/a, E2m/s, no snowfall and good visibility."
-        ],
-        "translation_flags": [],
-        "map_file": "data/1d157a84ff8c72d8f07a.png"
-      },
-      "cross_check": {
-        "scope": "JAN covers SW Hokkaido. Niseko describes local conditions. Its narrative has no direct conversion to JAN’s elevation ratings.",
-        "problems": [
-          "Wind slab",
-          "Storm slab"
-        ],
-        "notes": [
-          "Terms appearing in both reports: Storm slab.",
-          "Shared English terms in the reports: wind, snowpack.",
-          "JAN separates three elevation bands. Niseko’s quoted wording applies only in its stated context."
-        ],
-        "trend": [
-          {
-            "date": "2026-12-21",
-            "levels": [
-              null,
-              null,
-              null
-            ],
-            "confidence": [
-              null,
-              null,
-              null
-            ],
-            "pressure": null,
-            "base_snow": null,
-            "moiwa_wind": null
-          },
-          {
-            "date": "2026-12-22",
-            "levels": [
-              null,
-              null,
-              null
-            ],
-            "confidence": [
-              null,
-              null,
-              null
-            ],
-            "pressure": null,
-            "base_snow": null,
-            "moiwa_wind": null
-          },
-          {
-            "date": "2026-12-23",
-            "levels": [
-              2,
-              2,
-              1
-            ],
-            "confidence": [
-              "Fair",
-              "Fair",
-              "Fair"
-            ],
-            "pressure": "1028hPa",
-            "base_snow": "no snowfall",
-            "moiwa_wind": "WNW1.1m/s"
-          }
-        ],
-        "delta": {
-          "levels": [
-            null,
-            null,
-            null
-          ],
-          "confidence": [
-            [
-              null,
-              "Fair"
-            ],
-            [
-              null,
-              "Fair"
-            ],
-            [
-              null,
-              "Fair"
-            ]
-          ],
-          "pressure": null,
-          "base_snow": null,
-          "moiwa_wind": null
-        },
-        "regional": {
-          "ALP": {
-            "rating": "Moderate",
-            "confidence": "Fair"
-          },
-          "TL": {
-            "rating": "Moderate",
-            "confidence": "Fair"
-          },
-          "BTL": {
-            "rating": "Low",
-            "confidence": "Fair"
-          }
-        },
-        "local_risk": [
-          "The overall avalanche hazard level is low today.",
-          "Large scale surface slab avalanches will be highly likely to occur as the slabs develop in the next storm cycle."
-        ],
-        "local_hazards": [
-          "Moiwa 800m: -4.7℃, WNW1.1m/s, good visibility.",
-          "n/a, E2m/s, no snowfall and good visibility."
         ],
         "translation_flags": [],
         "glossary": {
