@@ -1,0 +1,9 @@
+{
+  "name": "Blaze's Avalanche Bulletin",
+  "short_name": "Avalanche",
+  "header": "#102c40",
+  "sun": "#ffbc49",
+  "light": { "accent": "#006865", "paper": "#ffffff", "canvas": "#eef3f6", "ink": "#102c40", "muted": "#496074", "line": "#d3dfe6", "soft": "#f4f8fa" },
+  "dark": { "accent": "#68e2ce", "paper": "#142b3b", "canvas": "#071721", "ink": "#f5fbff", "muted": "#bacfdc", "line": "#345064", "soft": "#1c3649" },
+  "mark": [[5,75],[38,22],[51,43],[64,29],[95,75],[73,75],[62,56],[53,67],[38,43],[19,75]]
+}
