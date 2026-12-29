@@ -135,6 +135,7 @@ def test_live_schema_contract(filename):
             assert c["trend"][-1]["levels"] == [3, 2, 2]
             assert c["trend"][-1]["confidence"] == ["Low", "Low", "Fair"]
             assert n["bulletin_number"] == 18 and n["observations"]["pressure"] == "1010hPa"
+            assert n["observations"]["moiwa_temp"] == "-12.2℃" and n["observations"]["moiwa_wind"] == "WNW5m/s"
             assert {g["number"] for g in n["gates"]} == {12, 10, 6}
         if d["date"] == "2026-12-25" and n:
             assert n["bulletin_number"] == 14 and n["translation_flags"][0]["kind"] == "Polarity"
@@ -143,8 +144,9 @@ def test_live_schema_contract(filename):
 def test_offline_export_integrity():
     source = (ROOT/"app.js").read_text(encoding="utf-8")
     export = source[source.index("async function exportDay"):source.index("function modal")]
+    compact = re.sub(r"\s+", "", export)
     assert "cssRules" in export and "readAsDataURL" in export
-    assert "janPanel(d.jan,true,true)" in export and "nisekoPanel(d.niseko,true,true,chart)" in export
+    assert "janPanel(d.jan,true,true)" in compact and "nisekoPanel(d.niseko,true,true,chart)" in compact
     assert "default-src 'none'" in export
     assert not re.search(r'<script[^>]+src=|<link ', export)
     sw = (ROOT/"sw.js").read_text(encoding="utf-8")

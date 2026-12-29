@@ -1,6 +1,6 @@
-# Avalanche bulletin PWA
+# Blaize's Avalanche Bulletin (PWA)
 
-Serve this directory over HTTPS or loopback. No build is needed for the committed snapshot. The application uses relative URLs, including under a project subdirectory.
+Single-page offline-first PWA combining JAN SW Hokkaido and Niseko Avalanche Info: merged morning summary bubble on top, side-by-side expandable verbatim reports below, and direct links to both originals. Serve this directory over HTTPS or loopback. No build is needed for the committed snapshot. The application uses relative URLs, including under a project subdirectory.
 
 ```sh
 python3 -m http.server 8765 --bind 127.0.0.1

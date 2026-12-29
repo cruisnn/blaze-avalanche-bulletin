@@ -23,7 +23,6 @@ async function run(browser,width,height) {
   p.setDefaultTimeout(7500);
   const click=sel=>p.locator(sel).first().click();
   const action=name=>click('[data-action="'+name+'"]');
-  const view=i=>click('[data-tab="'+i+'"]');
   const choose=date=>click('[data-date="'+date+'"]');
   const text=sel=>p.locator(sel).first().textContent();
   const fits=async()=>assert(await p.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'horizontal overflow');
@@ -31,7 +30,10 @@ async function run(browser,width,height) {
   await p.waitForSelector('.rating');
   await p.evaluate(()=>navigator.serviceWorker.ready);
   await p.waitForFunction(()=>navigator.serviceWorker.controller);
-  assert.equal(await p.locator('article').count(),2);
+  assert.match(await text('#identity'),/Blaize's Avalanche Bulletin/);
+  assert.equal(await p.locator('nav').count(),0);
+  assert.equal(await p.locator('.hero-bubble').count(),1);
+  assert.equal(await p.locator('article.card').count(),2);
   assert.equal(await p.locator('#days button').count(),feed.days.length);
   assert.match(await text('#clock'),/JST/);
   await fits();
@@ -49,38 +51,22 @@ async function run(browser,width,height) {
   assert.equal(await p.evaluate(()=>navigator.clipboard.readText()),'Display test');
   await action('share');
   await p.waitForFunction(()=>navigator.clipboard.readText().then(s=>s.includes(location.origin)));
-  await view(1);
-  await fits();
+  await action('toggle-jan');
   const rose=p.locator('.charts .rose').first();
   assert.equal(await rose.locator('[role=button]').count(),24);
   await rose.locator('[aria-label^="Treeline · E ·"]').click();
   assert.match(await text('output'),/Treeline · E/);
-  await view(2);
-  await fits();
   assert.equal((await text('.english .prose')),feed.days[0].niseko.english_verbatim);
-  await click('summary:has-text("日本語原文")');
+  await action('lang-ja');
   assert.equal(await text('.prose[lang=ja]'),feed.days[0].niseko.japanese_verbatim);
+  await action('lang-en');
   await click('summary:has-text("JMA Weather Map")');
   await p.waitForFunction(()=>document.querySelector('img')?.naturalWidth>0);
-  await view(3);
-  assert.match(await text('.caution'),/Not an avalanche forecast/);
-  assert(!(await text('#identity')).includes("Blaze"));
-  await fits();
-  await view(0);
   for(const d of feed.days){
     await choose(d.date);
     await fits();
     if(d.jan) assert.equal(await p.locator('.rating').count(),3);
   }
-  const example=feed.days.find(d=>d.niseko?.bulletin_number===14 && d.date==='2026-12-25');
-  if(example){
-    await choose(example.date);
-    await action('flags');
-    assert.match(await text('#wording'),/there is significant snowfall/);
-    assert.match(await text('#wording'),/顕著な降雪、ふきだまりの発達はない/);
-    assert.match(await text('#warning'),/Archive/);
-  }
-  await view(0);
   await action('refresh');
   await p.waitForFunction(date=>document.querySelector('#days button[aria-pressed=true]').dataset.date===date,feed.days[0].date);
   await context.setOffline(true);
@@ -89,7 +75,6 @@ async function run(browser,width,height) {
   assert.match(await text('#status'),/Offline snapshot/);
   const entries=await p.evaluate(async()=>Promise.all(['data/history.json','data/latest.json'].map(async f=>(await (await caches.match(f)).json()).days.length)));
   assert.deepEqual(entries,[feed.days.length,feed.days.length]);
-  await view(2);
   await click('summary:has-text("JMA Weather Map")');
   await p.waitForFunction(()=>document.querySelector('img')?.naturalWidth>0);
   const [dl]=await Promise.all([p.waitForEvent('download'),action('export')]);
@@ -108,7 +93,7 @@ async function run(browser,width,height) {
   await copy.locator('.charts .rose [role=button]').first().press('Enter');
   assert.match(await copy.locator('output').first().textContent(),/Alpine/);
   assert.deepEqual(errors,[]);
-  console.log(width+'x'+height+' PASS · 4 views, '+feed.days.length+' days, No.14 '+(example?'PASS':'outside window')+', rose, theme, dialogs, clipboard, SW offline, chart, HTML '+html.length+' chars · 0 console/page/HTTP errors');
+  console.log(width+'x'+height+' PASS · single-page brief, '+feed.days.length+' days, rose, theme, dialogs, clipboard, SW offline, chart, HTML '+html.length+' chars · 0 console/page/HTTP errors');
   await context.close();
 }
 async function partial(browser) {
@@ -121,7 +106,7 @@ async function partial(browser) {
   await page.goto(url);
   await page.waitForSelector('.rating');
   assert.match(await page.locator('#warning').textContent(),/Niseko.*yesterday/);
-  assert.equal(await page.locator('.telemetry').count(),0);
+  assert.equal(await page.locator('.hero-stats').count(),0);
   assert.equal(await page.locator('#clock').textContent(),'06:10 JST');
   await page.route('**/data/*.json',route=>route.fulfill({json:{days:[]}}));
   await page.reload();

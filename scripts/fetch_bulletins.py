@@ -240,8 +240,8 @@ def match(pattern, source):
 
 def observations(en, jp):
     header = en.split("\n")[0]
-    stations = re.split(r"(?=\b(?:Moiwa 800\s*m?|Hirafu|Annupuri|Mikaeri|Coastal data))", header, flags=re.I)
-    moiwa = next((s for s in stations if re.match(r"moiwa 800\b", s, re.I)), "")
+    stations = re.split(r"(?=\b(?:Moiwa 800\s*m?\b|Hirafu|Annupuri|Mikaeri|Coastal data))", header, flags=re.I)
+    moiwa = next((s for s in stations if re.match(r"moiwa 800(?:\s*m|\b)", s, re.I)), "")
     hirafu = next((s for s in stations if s.lower().startswith("hirafu")), "")
     temp = r"[+−-]?\d+(?:\.\d+)?\s*(?:℃|°C)"
     wind = r"\b[NESW]{1,3}\s*\d+(?:\.\d+)?\s*m/s|\b(?:light|strong) winds?\b"

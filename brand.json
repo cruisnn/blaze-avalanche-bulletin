@@ -1,9 +1,25 @@
 {
-  "name": "Blaze's Avalanche Bulletin",
-  "short_name": "Avalanche",
-  "header": "#102c40",
-  "sun": "#ffbc49",
-  "light": { "accent": "#006865", "paper": "#ffffff", "canvas": "#eef3f6", "ink": "#102c40", "muted": "#496074", "line": "#d3dfe6", "soft": "#f4f8fa" },
-  "dark": { "accent": "#68e2ce", "paper": "#142b3b", "canvas": "#071721", "ink": "#f5fbff", "muted": "#bacfdc", "line": "#345064", "soft": "#1c3649" },
+  "name": "Blaize's Avalanche Bulletin",
+  "short_name": "Blaize Avy",
+  "header": "#0c1b2a",
+  "sun": "#f59e0b",
+  "light": {
+    "accent": "#0d7a74",
+    "paper": "#ffffff",
+    "canvas": "#f3f6f9",
+    "ink": "#0f172a",
+    "muted": "#52657a",
+    "line": "#e2e8f0",
+    "soft": "#f8fafc"
+  },
+  "dark": {
+    "accent": "#38d9c0",
+    "paper": "#111d2b",
+    "canvas": "#081018",
+    "ink": "#f1f5f9",
+    "muted": "#94a3b8",
+    "line": "#223447",
+    "soft": "#162536"
+  },
   "mark": [[5,75],[38,22],[51,43],[64,29],[95,75],[73,75],[62,56],[53,67],[38,43],[19,75]]
 }

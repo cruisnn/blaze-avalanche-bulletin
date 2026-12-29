@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="">
+  <meta name="theme-color" content="#0c1b2a">
   <meta name="referrer" content="no-referrer">
-  <title>Avalanche Bulletin</title>
+  <title>Blaize's Avalanche Bulletin</title>
   <link rel="manifest" href="manifest.webmanifest">
   <link rel="icon" href="icon-192.png">
   <link rel="apple-touch-icon" href="icon-192.png">
@@ -14,20 +14,28 @@
   <script defer src="app.js"></script>
 </head>
 <body>
-  <header><div class="wrap mast">
-    <strong id="identity">Avalanche Bulletin</strong>
-    <div class="sync"><time id="clock"></time><span id="status" role="status">Loading…</span></div>
-    <div id="tools"></div>
-  </div></header>
+  <header>
+    <div class="wrap mast">
+      <div class="brand-row">
+        <strong id="identity">Blaize's Avalanche Bulletin</strong>
+        <div id="tools"></div>
+      </div>
+      <div class="meta-row">
+        <time id="clock"></time>
+        <span id="status" role="status">Loading…</span>
+      </div>
+    </div>
+  </header>
   <main class="wrap">
-    <div id="days" aria-label="JAN trend by day"></div>
+    <div id="days" aria-label="Recent days"></div>
     <div id="warning" role="alert"></div>
-    <nav aria-label="Views"></nav>
-    <div id="bar"></div>
-    <section id="reports" aria-label="Reports"><p>Loading public bulletins…</p></section>
+    <section id="reports" aria-label="Bulletins"><p class="loading-msg">Loading public bulletins…</p></section>
     <footer></footer>
   </main>
-  <dialog><form method="dialog"><button class="close" aria-label="Close">×</button></form><section></section></dialog>
+  <dialog>
+    <form method="dialog"><button class="close" aria-label="Close">×</button></form>
+    <section></section>
+  </dialog>
   <div id="toast" role="status"></div>
   <noscript>Enable JavaScript to read the bulletins.</noscript>
 </body>

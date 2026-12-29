@@ -1,5 +1,5 @@
 const PREFIX='avalanche-'+self.registration.scope+'-';
-const CACHE=PREFIX+'7d9f10681b19';
+const CACHE=PREFIX+'85ab79de040d';
 const shell=['./','index.html','brand.json','style.css','app.js','svg-diagrams.js',
   'manifest.webmanifest','icon-192.png','icon-512.png'];
 const url=file=>new URL(file,self.registration.scope).href;

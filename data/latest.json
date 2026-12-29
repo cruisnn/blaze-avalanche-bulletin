@@ -1,7 +1,7 @@
 {
-  "generated_at_jst": "2026-12-29T17:03:03+09:00",
-  "generated_at_utc": "2026-12-29T08:03:03+00:00",
-  "build_marker": "20261229-170303J",
+  "generated_at_jst": "2026-12-29T19:02:21+09:00",
+  "generated_at_utc": "2026-12-29T10:02:21+00:00",
+  "build_marker": "20261229-190221J",
   "days": [
     {
       "date": "2026-12-29",
@@ -153,8 +153,8 @@
         "observations": {
           "base_temp": "-8℃",
           "base_snow": "8cm",
-          "moiwa_temp": null,
-          "moiwa_wind": null,
+          "moiwa_temp": "-12.2℃",
+          "moiwa_wind": "WNW5m/s",
           "hirafu_temp": "-13.4℃",
           "hirafu_wind": "SW2.6m/s",
           "hirafu_snow": "15-20cm",
@@ -229,7 +229,7 @@
             ],
             "pressure": "1010hPa",
             "base_snow": "20cm",
-            "moiwa_wind": null
+            "moiwa_wind": "WNW3.3m/s"
           },
           {
             "date": "2026-12-28",
@@ -245,7 +245,7 @@
             ],
             "pressure": "1013hPa",
             "base_snow": "降雪30cm",
-            "moiwa_wind": null
+            "moiwa_wind": "light wind"
           },
           {
             "date": "2026-12-29",
@@ -261,7 +261,7 @@
             ],
             "pressure": "1010hPa",
             "base_snow": "8cm",
-            "moiwa_wind": null
+            "moiwa_wind": "WNW5m/s"
           }
         ],
         "delta": {
@@ -286,7 +286,7 @@
           ],
           "pressure": 0.0,
           "base_snow": -12.0,
-          "moiwa_wind": null
+          "moiwa_wind": 1.7
         },
         "regional": {
           "ALP": {
@@ -484,8 +484,8 @@
         "observations": {
           "base_temp": "-8℃",
           "base_snow": "降雪30cm",
-          "moiwa_temp": null,
-          "moiwa_wind": null,
+          "moiwa_temp": "-10.8℃",
+          "moiwa_wind": "light wind",
           "hirafu_temp": "-11.8℃",
           "hirafu_wind": "WSW1.0m/s",
           "hirafu_snow": "60cm",
@@ -539,7 +539,7 @@
             ],
             "pressure": "1001hPa",
             "base_snow": "20cm",
-            "moiwa_wind": null
+            "moiwa_wind": "NNW20.6m/s"
           },
           {
             "date": "2026-12-27",
@@ -555,7 +555,7 @@
             ],
             "pressure": "1010hPa",
             "base_snow": "20cm",
-            "moiwa_wind": null
+            "moiwa_wind": "WNW3.3m/s"
           },
           {
             "date": "2026-12-28",
@@ -571,7 +571,7 @@
             ],
             "pressure": "1013hPa",
             "base_snow": "降雪30cm",
-            "moiwa_wind": null
+            "moiwa_wind": "light wind"
           }
         ],
         "delta": {
@@ -791,8 +791,8 @@
         "observations": {
           "base_temp": "-10℃",
           "base_snow": "20cm",
-          "moiwa_temp": null,
-          "moiwa_wind": null,
+          "moiwa_temp": "-15.5℃",
+          "moiwa_wind": "WNW3.3m/s",
           "hirafu_temp": "-16.8℃",
           "hirafu_wind": "WSW3.8m/s",
           "hirafu_snow": null,
@@ -839,7 +839,7 @@
             ],
             "pressure": "1020hPa",
             "base_snow": "light snowfall",
-            "moiwa_wind": null
+            "moiwa_wind": "NW2.5m/s"
           },
           {
             "date": "2026-12-26",
@@ -855,7 +855,7 @@
             ],
             "pressure": "1001hPa",
             "base_snow": "20cm",
-            "moiwa_wind": null
+            "moiwa_wind": "NNW20.6m/s"
           },
           {
             "date": "2026-12-27",
@@ -871,7 +871,7 @@
             ],
             "pressure": "1010hPa",
             "base_snow": "20cm",
-            "moiwa_wind": null
+            "moiwa_wind": "WNW3.3m/s"
           }
         ],
         "delta": {
@@ -896,7 +896,7 @@
           ],
           "pressure": -10.0,
           "base_snow": null,
-          "moiwa_wind": null
+          "moiwa_wind": 0.8
         },
         "regional": {
           "ALP": {
@@ -1084,8 +1084,8 @@
         "observations": {
           "base_temp": "-8℃",
           "base_snow": "20cm",
-          "moiwa_temp": null,
-          "moiwa_wind": null,
+          "moiwa_temp": "-11.9℃",
+          "moiwa_wind": "NNW20.6m/s",
           "hirafu_temp": "-12.3℃",
           "hirafu_wind": "W12.3m/s",
           "hirafu_snow": null,
@@ -1137,7 +1137,7 @@
             ],
             "pressure": "1015hPa",
             "base_snow": "5cm",
-            "moiwa_wind": null
+            "moiwa_wind": "NW3.1m/s"
           },
           {
             "date": "2026-12-25",
@@ -1153,7 +1153,7 @@
             ],
             "pressure": "1020hPa",
             "base_snow": "light snowfall",
-            "moiwa_wind": null
+            "moiwa_wind": "NW2.5m/s"
           },
           {
             "date": "2026-12-26",
@@ -1169,7 +1169,7 @@
             ],
             "pressure": "1001hPa",
             "base_snow": "20cm",
-            "moiwa_wind": null
+            "moiwa_wind": "NNW20.6m/s"
           }
         ],
         "delta": {
@@ -1194,7 +1194,7 @@
           ],
           "pressure": -14.0,
           "base_snow": 15.0,
-          "moiwa_wind": null
+          "moiwa_wind": 17.5
         },
         "regional": {
           "ALP": {
@@ -1346,8 +1346,8 @@
         "observations": {
           "base_temp": "-8℃",
           "base_snow": "light snowfall",
-          "moiwa_temp": null,
-          "moiwa_wind": null,
+          "moiwa_temp": "-9.8℃",
+          "moiwa_wind": "NW2.5m/s",
           "hirafu_temp": "-11.0℃",
           "hirafu_wind": "W1.4m/s",
           "hirafu_snow": null,
@@ -1400,7 +1400,7 @@
             ],
             "pressure": "1028hPa",
             "base_snow": "no snowfall",
-            "moiwa_wind": null
+            "moiwa_wind": "WNW1.1m/s"
           },
           {
             "date": "2026-12-24",
@@ -1416,7 +1416,7 @@
             ],
             "pressure": "1015hPa",
             "base_snow": "5cm",
-            "moiwa_wind": null
+            "moiwa_wind": "NW3.1m/s"
           },
           {
             "date": "2026-12-25",
@@ -1432,7 +1432,7 @@
             ],
             "pressure": "1020hPa",
             "base_snow": "light snowfall",
-            "moiwa_wind": null
+            "moiwa_wind": "NW2.5m/s"
           }
         ],
         "delta": {
@@ -1457,7 +1457,7 @@
           ],
           "pressure": -8.0,
           "base_snow": null,
-          "moiwa_wind": null
+          "moiwa_wind": 1.4
         },
         "regional": {
           "ALP": {
@@ -1635,8 +1635,8 @@
         "observations": {
           "base_temp": "0℃",
           "base_snow": "5cm",
-          "moiwa_temp": null,
-          "moiwa_wind": null,
+          "moiwa_temp": "-3.6℃",
+          "moiwa_wind": "NW3.1m/s",
           "hirafu_temp": "-4.8℃",
           "hirafu_wind": "W3.3m/s",
           "hirafu_snow": null,
@@ -1697,7 +1697,7 @@
             ],
             "pressure": "1028hPa",
             "base_snow": "no snowfall",
-            "moiwa_wind": null
+            "moiwa_wind": "WNW1.1m/s"
           },
           {
             "date": "2026-12-24",
@@ -1713,7 +1713,7 @@
             ],
             "pressure": "1015hPa",
             "base_snow": "5cm",
-            "moiwa_wind": null
+            "moiwa_wind": "NW3.1m/s"
           }
         ],
         "delta": {
@@ -1890,8 +1890,8 @@
         "observations": {
           "base_temp": "-5℃",
           "base_snow": "no snowfall",
-          "moiwa_temp": null,
-          "moiwa_wind": null,
+          "moiwa_temp": "-4.7℃",
+          "moiwa_wind": "WNW1.1m/s",
           "hirafu_temp": "-5.5℃",
           "hirafu_wind": "NE6.1m/s",
           "hirafu_snow": null,
@@ -1969,7 +1969,7 @@
             ],
             "pressure": "1028hPa",
             "base_snow": "no snowfall",
-            "moiwa_wind": null
+            "moiwa_wind": "WNW1.1m/s"
           }
         ],
         "delta": {
